@@ -1,0 +1,101 @@
+product_id,product_name,category,sub_category,unit_price,standard_cost,brand
+P001,Skincare Product 001,Beauty,Skincare,11444.12,7088.17,Aero
+P002,Fitness Product 002,Sports,Fitness,14057.17,9446.61,DailyPlus
+P003,Mobile Accessories Product 003,Electronics,Mobile Accessories,6509.54,2935.77,UrbanNest
+P004,Fitness Product 004,Sports,Fitness,1322.19,745.31,Nova
+P005,Fitness Product 005,Sports,Fitness,23376.65,11051.93,Aero
+P006,Mobile Accessories Product 006,Electronics,Mobile Accessories,10338.9,7276.11,Aero
+P007,Footwear Product 007,Fashion,Footwear,11322.72,8522.02,Aero
+P008,Skincare Product 008,Beauty,Skincare,17130.71,11450.02,BrightWay
+P009,Appliances Product 009,Home & Kitchen,Appliances,21534.11,10533.39,BrightWay
+P010,Makeup Product 010,Beauty,Makeup,3357.21,2595.05,Nova
+P011,Mobile Accessories Product 011,Electronics,Mobile Accessories,11681.5,8028.71,Aero
+P012,Outdoor Product 012,Sports,Outdoor,20618.34,10962.34,DailyPlus
+P013,Home Decor Product 013,Home & Kitchen,Home Decor,4873.32,3600.5,Nova
+P014,Computers Product 014,Electronics,Computers,10596.17,7446.96,Nova
+P015,Kitchenware Product 015,Home & Kitchen,Kitchenware,1867.81,1206.61,Aero
+P016,Sportswear Product 016,Sports,Sportswear,17640.5,8221.59,Nova
+P017,Personal Care Product 017,Beauty,Personal Care,6010.61,3135.73,Nova
+P018,Appliances Product 018,Home & Kitchen,Appliances,24837.39,13096.09,BrightWay
+P019,Accessories Product 019,Fashion,Accessories,15027.36,10097.42,DailyPlus
+P020,Home Decor Product 020,Home & Kitchen,Home Decor,21930.21,17002.04,BrightWay
+P021,Home Decor Product 021,Home & Kitchen,Home Decor,7651.42,3597.06,BrightWay
+P022,Appliances Product 022,Home & Kitchen,Appliances,17032.0,10788.59,Nova
+P023,Accessories Product 023,Fashion,Accessories,16848.29,11950.75,DailyPlus
+P024,Personal Care Product 024,Beauty,Personal Care,3899.6,2239.27,BrightWay
+P025,Skincare Product 025,Beauty,Skincare,21262.66,11678.37,UrbanNest
+P026,Skincare Product 026,Beauty,Skincare,14146.17,10883.63,BrightWay
+P027,Fitness Product 027,Sports,Fitness,9831.79,5251.64,DailyPlus
+P028,Mobile Accessories Product 028,Electronics,Mobile Accessories,21207.91,10190.68,UrbanNest
+P029,Mobile Accessories Product 029,Electronics,Mobile Accessories,9552.77,6205.86,Nova
+P030,Audio Product 030,Electronics,Audio,20154.34,12977.43,BrightWay
+P031,Home Decor Product 031,Home & Kitchen,Home Decor,5379.45,4030.93,DailyPlus
+P032,Audio Product 032,Electronics,Audio,23440.56,17990.29,Nova
+P033,Skincare Product 033,Beauty,Skincare,17450.53,11905.51,Aero
+P034,Appliances Product 034,Home & Kitchen,Appliances,8175.05,4442.4,Aero
+P035,Sportswear Product 035,Sports,Sportswear,9108.64,4885.1,BrightWay
+P036,Personal Care Product 036,Beauty,Personal Care,2644.48,2046.39,Aero
+P037,Clothing Product 037,Fashion,Clothing,9392.48,5509.6,BrightWay
+P038,Appliances Product 038,Home & Kitchen,Appliances,3817.88,2046.6,BrightWay
+P039,Sportswear Product 039,Sports,Sportswear,10554.94,5280.59,DailyPlus
+P040,Home Decor Product 040,Home & Kitchen,Home Decor,14329.78,7610.42,BrightWay
+P041,Footwear Product 041,Fashion,Footwear,19130.34,11693.32,Aero
+P042,Skincare Product 042,Beauty,Skincare,18371.75,10402.42,UrbanNest
+P043,Outdoor Product 043,Sports,Outdoor,4763.38,3541.53,Nova
+P044,Fitness Product 044,Sports,Fitness,21007.9,9968.86,Nova
+P045,Mobile Accessories Product 045,Electronics,Mobile Accessories,3608.79,2375.06,Nova
+P046,Kitchenware Product 046,Home & Kitchen,Kitchenware,5623.25,3376.67,Nova
+P047,Sportswear Product 047,Sports,Sportswear,16734.52,10935.2,Aero
+P048,Skincare Product 048,Beauty,Skincare,362.99,229.43,Nova
+P049,Computers Product 049,Electronics,Computers,18109.38,11350.84,DailyPlus
+P050,Computers Product 050,Electronics,Computers,20365.3,13694.26,UrbanNest
+P051,Audio Product 051,Electronics,Audio,13203.76,6991.65,BrightWay
+P052,Outdoor Product 052,Sports,Outdoor,20416.32,10988.41,Aero
+P053,Mobile Accessories Product 053,Electronics,Mobile Accessories,23989.59,14429.0,UrbanNest
+P054,Home Decor Product 054,Home & Kitchen,Home Decor,17163.23,12525.66,Nova
+P055,Mobile Accessories Product 055,Electronics,Mobile Accessories,9604.75,6073.96,Nova
+P056,Computers Product 056,Electronics,Computers,4449.31,2736.12,Aero
+P057,Accessories Product 057,Fashion,Accessories,24436.76,18849.71,BrightWay
+P058,Audio Product 058,Electronics,Audio,5442.14,4008.02,BrightWay
+P059,Personal Care Product 059,Beauty,Personal Care,1353.74,642.4,DailyPlus
+P060,Sportswear Product 060,Sports,Sportswear,16520.11,8411.83,DailyPlus
+P061,Audio Product 061,Electronics,Audio,14757.5,10304.34,Aero
+P062,Mobile Accessories Product 062,Electronics,Mobile Accessories,4227.77,2237.99,Aero
+P063,Outdoor Product 063,Sports,Outdoor,9718.39,6745.69,Nova
+P064,Sportswear Product 064,Sports,Sportswear,24362.22,11394.69,Aero
+P065,Kitchenware Product 065,Home & Kitchen,Kitchenware,8645.7,6084.6,BrightWay
+P066,Personal Care Product 066,Beauty,Personal Care,933.72,504.39,Aero
+P067,Skincare Product 067,Beauty,Skincare,9023.12,6862.78,Aero
+P068,Appliances Product 068,Home & Kitchen,Appliances,14728.7,8475.25,BrightWay
+P069,Clothing Product 069,Fashion,Clothing,17884.09,8532.01,UrbanNest
+P070,Makeup Product 070,Beauty,Makeup,19639.48,9837.64,Aero
+P071,Footwear Product 071,Fashion,Footwear,2841.46,1283.53,DailyPlus
+P072,Personal Care Product 072,Beauty,Personal Care,19080.39,9229.88,Nova
+P073,Home Decor Product 073,Home & Kitchen,Home Decor,11330.32,7172.82,Aero
+P074,Audio Product 074,Electronics,Audio,2421.55,1532.58,BrightWay
+P075,Outdoor Product 075,Sports,Outdoor,21619.21,9816.69,Aero
+P076,Skincare Product 076,Beauty,Skincare,18175.13,11534.79,UrbanNest
+P077,Sportswear Product 077,Sports,Sportswear,4404.66,2535.51,UrbanNest
+P078,Footwear Product 078,Fashion,Footwear,6855.49,3415.12,UrbanNest
+P079,Personal Care Product 079,Beauty,Personal Care,10642.34,6489.66,Nova
+P080,Footwear Product 080,Fashion,Footwear,23615.71,16245.17,Aero
+P081,Sportswear Product 081,Sports,Sportswear,5048.6,2450.09,DailyPlus
+P082,Mobile Accessories Product 082,Electronics,Mobile Accessories,8437.99,5524.04,DailyPlus
+P083,Personal Care Product 083,Beauty,Personal Care,10878.28,7851.58,BrightWay
+P084,Home Decor Product 084,Home & Kitchen,Home Decor,8151.5,6216.35,UrbanNest
+P085,Personal Care Product 085,Beauty,Personal Care,4604.4,2677.09,DailyPlus
+P086,Accessories Product 086,Fashion,Accessories,17433.95,10670.14,BrightWay
+P087,Home Decor Product 087,Home & Kitchen,Home Decor,9525.17,6852.82,Aero
+P088,Clothing Product 088,Fashion,Clothing,23314.27,12028.62,BrightWay
+P089,Appliances Product 089,Home & Kitchen,Appliances,19235.92,8827.02,Aero
+P090,Home Decor Product 090,Home & Kitchen,Home Decor,19981.6,14473.13,Nova
+P091,Makeup Product 091,Beauty,Makeup,12581.72,8291.36,UrbanNest
+P092,Accessories Product 092,Fashion,Accessories,4021.75,2371.35,Aero
+P093,Mobile Accessories Product 093,Electronics,Mobile Accessories,24768.38,15062.83,Aero
+P094,Sportswear Product 094,Sports,Sportswear,23101.69,17025.46,Aero
+P095,Fitness Product 095,Sports,Fitness,19808.88,11264.22,BrightWay
+P096,Sportswear Product 096,Sports,Sportswear,22876.15,11119.91,UrbanNest
+P097,Clothing Product 097,Fashion,Clothing,16244.6,7547.53,Aero
+P098,Footwear Product 098,Fashion,Footwear,2826.42,1363.86,UrbanNest
+P099,Sportswear Product 099,Sports,Sportswear,13065.18,8382.24,BrightWay
+P100,Home Decor Product 100,Home & Kitchen,Home Decor,9477.17,5712.94,BrightWay

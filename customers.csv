@@ -1,0 +1,501 @@
+customer_id,customer_name,gender,age,city,state,signup_date,customer_segment
+C0001,Customer 0001,Other,35,Bhopal,Madhya Pradesh,2022-02-21,New
+C0002,Customer 0002,Other,65,Pune,Maharashtra,2022-07-29,Loyal
+C0003,Customer 0003,Male,20,Bhopal,Madhya Pradesh,2025-04-24,New
+C0004,Customer 0004,Other,56,Mumbai,Maharashtra,2023-04-22,New
+C0005,Customer 0005,Other,52,Mumbai,Maharashtra,2025-08-23,Regular
+C0006,Customer 0006,Male,18,Hyderabad,Telangana,2025-04-21,Loyal
+C0007,Customer 0007,Male,35,Pune,Maharashtra,2024-05-15,New
+C0008,Customer 0008,Female,42,Delhi,Delhi,2022-07-29,New
+C0009,Customer 0009,Male,20,Delhi,Delhi,2025-05-21,Regular
+C0010,Customer 0010,Male,23,Chennai,Tamil Nadu,2022-09-13,Regular
+C0011,Customer 0011,Other,30,Kolkata,West Bengal,2024-01-11,Regular
+C0012,Customer 0012,Female,36,Indore,Madhya Pradesh,2025-09-16,Loyal
+C0013,Customer 0013,Male,35,Mumbai,Maharashtra,2022-07-26,Regular
+C0014,Customer 0014,Male,40,Delhi,Delhi,2022-11-30,New
+C0015,Customer 0015,Other,22,Jaipur,Rajasthan,2025-10-31,Regular
+C0016,Customer 0016,Other,33,Pune,Maharashtra,2024-12-29,New
+C0017,Customer 0017,Other,62,Bengaluru,Karnataka,2023-07-07,Regular
+C0018,Customer 0018,Female,20,Delhi,Delhi,2022-04-25,Loyal
+C0019,Customer 0019,Female,31,Bengaluru,Karnataka,2023-07-03,Loyal
+C0020,Customer 0020,Female,59,Kolkata,West Bengal,2023-10-07,Regular
+C0021,Customer 0021,Male,26,Hyderabad,Telangana,2022-10-20,New
+C0022,Customer 0022,Male,65,Chennai,Tamil Nadu,2025-01-08,Regular
+C0023,Customer 0023,Male,32,Kolkata,West Bengal,2024-03-28,Loyal
+C0024,Customer 0024,Male,23,Pune,Maharashtra,2024-11-09,Loyal
+C0025,Customer 0025,Other,28,Bhopal,Madhya Pradesh,2022-11-10,Loyal
+C0026,Customer 0026,Female,42,Bengaluru,Karnataka,2025-05-06,Regular
+C0027,Customer 0027,Male,53,Hyderabad,Telangana,2024-12-19,Loyal
+C0028,Customer 0028,Other,25,Indore,Madhya Pradesh,2025-10-25,Regular
+C0029,Customer 0029,Other,39,Chennai,Tamil Nadu,2023-07-01,New
+C0030,Customer 0030,Male,18,Bengaluru,Karnataka,2022-11-20,Loyal
+C0031,Customer 0031,Female,50,Jaipur,Rajasthan,2024-10-22,Loyal
+C0032,Customer 0032,Other,56,Jaipur,Rajasthan,2025-08-01,New
+C0033,Customer 0033,Other,51,Delhi,Delhi,2022-11-27,Loyal
+C0034,Customer 0034,Male,19,Kolkata,West Bengal,2023-10-26,New
+C0035,Customer 0035,Female,21,Delhi,Delhi,2023-09-22,New
+C0036,Customer 0036,Female,64,Kolkata,West Bengal,2022-06-11,Regular
+C0037,Customer 0037,Female,26,Bhopal,Madhya Pradesh,2024-12-26,Regular
+C0038,Customer 0038,Male,51,Chennai,Tamil Nadu,2022-12-05,Loyal
+C0039,Customer 0039,Other,64,Bengaluru,Karnataka,2023-03-10,Regular
+C0040,Customer 0040,Other,59,Jaipur,Rajasthan,2024-03-28,Regular
+C0041,Customer 0041,Female,33,Chennai,Tamil Nadu,2024-07-13,New
+C0042,Customer 0042,Other,53,Delhi,Delhi,2022-02-13,New
+C0043,Customer 0043,Female,63,Mumbai,Maharashtra,2022-01-15,Regular
+C0044,Customer 0044,Female,39,Mumbai,Maharashtra,2022-05-19,New
+C0045,Customer 0045,Other,49,Mumbai,Maharashtra,2023-07-25,New
+C0046,Customer 0046,Other,48,Pune,Maharashtra,2025-03-15,New
+C0047,Customer 0047,Female,24,Hyderabad,Telangana,2024-04-13,New
+C0048,Customer 0048,Male,44,Bengaluru,Karnataka,2023-12-27,Regular
+C0049,Customer 0049,Other,59,Indore,Madhya Pradesh,2025-10-11,New
+C0050,Customer 0050,Female,33,Bengaluru,Karnataka,2023-11-26,New
+C0051,Customer 0051,Female,45,Chennai,Tamil Nadu,2024-07-07,New
+C0052,Customer 0052,Female,46,Hyderabad,Telangana,2023-05-27,Loyal
+C0053,Customer 0053,Female,59,Chennai,Tamil Nadu,2022-07-20,Loyal
+C0054,Customer 0054,Female,28,Indore,Madhya Pradesh,2022-07-11,Regular
+C0055,Customer 0055,Male,21,Hyderabad,Telangana,2023-03-14,New
+C0056,Customer 0056,Male,47,Indore,Madhya Pradesh,2024-03-10,Regular
+C0057,Customer 0057,Other,49,Chennai,Tamil Nadu,2025-09-17,New
+C0058,Customer 0058,Female,55,Jaipur,Rajasthan,2023-03-22,Regular
+C0059,Customer 0059,Female,21,Indore,Madhya Pradesh,2023-10-05,Regular
+C0060,Customer 0060,Female,21,Chennai,Tamil Nadu,2024-12-23,Loyal
+C0061,Customer 0061,Female,56,Bhopal,Madhya Pradesh,2023-01-16,New
+C0062,Customer 0062,Female,54,Mumbai,Maharashtra,2024-04-06,New
+C0063,Customer 0063,Other,23,Kolkata,West Bengal,2022-03-23,Regular
+C0064,Customer 0064,Other,38,Kolkata,West Bengal,2025-03-03,Loyal
+C0065,Customer 0065,Other,38,Mumbai,Maharashtra,2025-10-03,New
+C0066,Customer 0066,Other,59,Bengaluru,Karnataka,2022-09-26,Regular
+C0067,Customer 0067,Female,47,Delhi,Delhi,2022-05-29,Regular
+C0068,Customer 0068,Female,52,Kolkata,West Bengal,2022-07-24,New
+C0069,Customer 0069,Male,22,Jaipur,Rajasthan,2022-09-29,Loyal
+C0070,Customer 0070,Female,46,Delhi,Delhi,2023-08-07,Loyal
+C0071,Customer 0071,Other,51,Jaipur,Rajasthan,2025-06-06,New
+C0072,Customer 0072,Other,24,Chennai,Tamil Nadu,2023-09-06,Loyal
+C0073,Customer 0073,Female,24,Pune,Maharashtra,2023-06-26,Regular
+C0074,Customer 0074,Male,56,Pune,Maharashtra,2023-07-12,New
+C0075,Customer 0075,Other,58,Delhi,Delhi,2023-02-21,Loyal
+C0076,Customer 0076,Male,21,Chennai,Tamil Nadu,2024-09-27,New
+C0077,Customer 0077,Female,18,Bengaluru,Karnataka,2023-07-21,Regular
+C0078,Customer 0078,Male,28,Pune,Maharashtra,2025-07-28,Regular
+C0079,Customer 0079,Other,18,Chennai,Tamil Nadu,2024-05-25,New
+C0080,Customer 0080,Female,41,Pune,Maharashtra,2025-01-22,Regular
+C0081,Customer 0081,Female,20,Pune,Maharashtra,2024-05-30,Regular
+C0082,Customer 0082,Female,61,Indore,Madhya Pradesh,2024-01-03,New
+C0083,Customer 0083,Other,44,Bhopal,Madhya Pradesh,2023-12-26,Loyal
+C0084,Customer 0084,Female,29,Pune,Maharashtra,2023-04-30,Loyal
+C0085,Customer 0085,Other,39,Indore,Madhya Pradesh,2023-01-03,Loyal
+C0086,Customer 0086,Other,33,Bengaluru,Karnataka,2025-10-03,Regular
+C0087,Customer 0087,Female,48,Bhopal,Madhya Pradesh,2024-02-23,New
+C0088,Customer 0088,Male,32,Hyderabad,Telangana,2023-12-18,New
+C0089,Customer 0089,Male,35,Mumbai,Maharashtra,2024-03-27,Loyal
+C0090,Customer 0090,Other,50,Jaipur,Rajasthan,2023-12-21,Regular
+C0091,Customer 0091,Female,25,Chennai,Tamil Nadu,2023-11-10,Loyal
+C0092,Customer 0092,Other,34,Jaipur,Rajasthan,2023-01-01,New
+C0093,Customer 0093,Male,64,Kolkata,West Bengal,2024-06-08,Loyal
+C0094,Customer 0094,Other,25,Bengaluru,Karnataka,2025-05-26,Regular
+C0095,Customer 0095,Male,20,Kolkata,West Bengal,2023-01-25,Regular
+C0096,Customer 0096,Other,61,Indore,Madhya Pradesh,2024-11-30,Regular
+C0097,Customer 0097,Male,22,Mumbai,Maharashtra,2024-01-16,Loyal
+C0098,Customer 0098,Male,60,Delhi,Delhi,2025-06-30,Loyal
+C0099,Customer 0099,Male,60,Jaipur,Rajasthan,2024-11-04,Regular
+C0100,Customer 0100,Other,26,Bengaluru,Karnataka,2023-08-29,New
+C0101,Customer 0101,Other,29,Bengaluru,Karnataka,2025-10-19,Regular
+C0102,Customer 0102,Other,18,Jaipur,Rajasthan,2024-04-11,Regular
+C0103,Customer 0103,Other,56,Mumbai,Maharashtra,2024-05-30,Regular
+C0104,Customer 0104,Male,61,Hyderabad,Telangana,2024-06-23,New
+C0105,Customer 0105,Other,23,Hyderabad,Telangana,2022-12-14,Regular
+C0106,Customer 0106,Female,33,Kolkata,West Bengal,2023-11-18,Regular
+C0107,Customer 0107,Female,19,Mumbai,Maharashtra,2023-02-12,New
+C0108,Customer 0108,Female,47,Hyderabad,Telangana,2025-06-05,Regular
+C0109,Customer 0109,Other,62,Kolkata,West Bengal,2023-02-03,Regular
+C0110,Customer 0110,Female,59,Bengaluru,Karnataka,2023-05-15,Regular
+C0111,Customer 0111,Female,29,Bhopal,Madhya Pradesh,2024-05-20,Loyal
+C0112,Customer 0112,Female,53,Chennai,Tamil Nadu,2024-08-09,New
+C0113,Customer 0113,Female,47,Bhopal,Madhya Pradesh,2024-07-23,Regular
+C0114,Customer 0114,Male,46,Chennai,Tamil Nadu,2025-05-04,Regular
+C0115,Customer 0115,Other,46,Chennai,Tamil Nadu,2024-05-23,Loyal
+C0116,Customer 0116,Male,33,Hyderabad,Telangana,2024-07-10,Loyal
+C0117,Customer 0117,Male,58,Jaipur,Rajasthan,2024-12-03,New
+C0118,Customer 0118,Other,36,Hyderabad,Telangana,2022-06-08,New
+C0119,Customer 0119,Other,23,Delhi,Delhi,2023-10-17,New
+C0120,Customer 0120,Other,27,Mumbai,Maharashtra,2024-02-24,Regular
+C0121,Customer 0121,Male,39,Bhopal,Madhya Pradesh,2024-04-29,Regular
+C0122,Customer 0122,Female,44,Bengaluru,Karnataka,2022-05-08,Regular
+C0123,Customer 0123,Other,42,Kolkata,West Bengal,2022-02-10,Regular
+C0124,Customer 0124,Male,44,Delhi,Delhi,2023-09-04,Regular
+C0125,Customer 0125,Female,49,Chennai,Tamil Nadu,2025-05-20,New
+C0126,Customer 0126,Female,42,Bengaluru,Karnataka,2024-09-21,Regular
+C0127,Customer 0127,Male,26,Bengaluru,Karnataka,2022-12-05,Loyal
+C0128,Customer 0128,Male,55,Chennai,Tamil Nadu,2022-02-25,Regular
+C0129,Customer 0129,Other,45,Indore,Madhya Pradesh,2022-06-21,New
+C0130,Customer 0130,Female,34,Hyderabad,Telangana,2023-01-08,Regular
+C0131,Customer 0131,Male,39,Mumbai,Maharashtra,2024-07-20,Loyal
+C0132,Customer 0132,Male,34,Bengaluru,Karnataka,2023-07-24,Loyal
+C0133,Customer 0133,Other,52,Hyderabad,Telangana,2022-02-09,New
+C0134,Customer 0134,Other,22,Delhi,Delhi,2023-04-05,Loyal
+C0135,Customer 0135,Female,30,Indore,Madhya Pradesh,2022-03-05,Loyal
+C0136,Customer 0136,Female,26,Kolkata,West Bengal,2022-11-09,Regular
+C0137,Customer 0137,Female,47,Bhopal,Madhya Pradesh,2025-03-01,Regular
+C0138,Customer 0138,Other,56,Delhi,Delhi,2022-12-10,Loyal
+C0139,Customer 0139,Male,24,Bhopal,Madhya Pradesh,2022-12-02,Regular
+C0140,Customer 0140,Other,42,Jaipur,Rajasthan,2025-03-25,Regular
+C0141,Customer 0141,Other,62,Mumbai,Maharashtra,2022-06-05,Loyal
+C0142,Customer 0142,Other,37,Mumbai,Maharashtra,2022-07-28,Loyal
+C0143,Customer 0143,Other,20,Kolkata,West Bengal,2022-09-05,Regular
+C0144,Customer 0144,Male,22,Bengaluru,Karnataka,2025-09-16,Regular
+C0145,Customer 0145,Male,49,Delhi,Delhi,2022-01-26,New
+C0146,Customer 0146,Male,63,Delhi,Delhi,2025-07-25,New
+C0147,Customer 0147,Other,35,Pune,Maharashtra,2024-12-04,Regular
+C0148,Customer 0148,Male,45,Chennai,Tamil Nadu,2024-09-17,Loyal
+C0149,Customer 0149,Male,33,Kolkata,West Bengal,2023-07-04,Loyal
+C0150,Customer 0150,Male,33,Bhopal,Madhya Pradesh,2023-07-26,Loyal
+C0151,Customer 0151,Other,42,Kolkata,West Bengal,2025-06-03,Regular
+C0152,Customer 0152,Female,49,Hyderabad,Telangana,2023-10-28,New
+C0153,Customer 0153,Male,56,Jaipur,Rajasthan,2023-11-29,Regular
+C0154,Customer 0154,Female,51,Jaipur,Rajasthan,2025-02-12,Loyal
+C0155,Customer 0155,Other,44,Bhopal,Madhya Pradesh,2023-05-10,Regular
+C0156,Customer 0156,Other,63,Mumbai,Maharashtra,2024-09-02,Regular
+C0157,Customer 0157,Male,32,Indore,Madhya Pradesh,2022-07-10,Regular
+C0158,Customer 0158,Other,55,Mumbai,Maharashtra,2023-09-20,Regular
+C0159,Customer 0159,Male,45,Chennai,Tamil Nadu,2024-12-23,Loyal
+C0160,Customer 0160,Male,62,Chennai,Tamil Nadu,2023-11-09,Regular
+C0161,Customer 0161,Female,25,Jaipur,Rajasthan,2023-05-30,Regular
+C0162,Customer 0162,Other,52,Delhi,Delhi,2022-09-02,Loyal
+C0163,Customer 0163,Female,65,Pune,Maharashtra,2023-01-28,Regular
+C0164,Customer 0164,Other,36,Kolkata,West Bengal,2024-12-10,Loyal
+C0165,Customer 0165,Female,41,Mumbai,Maharashtra,2023-08-30,New
+C0166,Customer 0166,Female,35,Indore,Madhya Pradesh,2024-12-29,New
+C0167,Customer 0167,Male,62,Indore,Madhya Pradesh,2025-02-07,Loyal
+C0168,Customer 0168,Female,54,Hyderabad,Telangana,2022-07-30,Regular
+C0169,Customer 0169,Male,29,Hyderabad,Telangana,2024-06-21,Loyal
+C0170,Customer 0170,Female,22,Jaipur,Rajasthan,2024-09-05,Regular
+C0171,Customer 0171,Other,61,Bhopal,Madhya Pradesh,2025-03-27,New
+C0172,Customer 0172,Male,23,Pune,Maharashtra,2025-02-26,Loyal
+C0173,Customer 0173,Male,56,Bhopal,Madhya Pradesh,2025-02-16,Regular
+C0174,Customer 0174,Other,42,Kolkata,West Bengal,2023-04-08,Regular
+C0175,Customer 0175,Other,45,Hyderabad,Telangana,2023-09-01,Regular
+C0176,Customer 0176,Other,65,Kolkata,West Bengal,2022-05-04,New
+C0177,Customer 0177,Female,34,Mumbai,Maharashtra,2025-07-05,Regular
+C0178,Customer 0178,Female,53,Pune,Maharashtra,2023-05-07,New
+C0179,Customer 0179,Male,62,Indore,Madhya Pradesh,2024-04-16,Regular
+C0180,Customer 0180,Female,36,Jaipur,Rajasthan,2022-03-08,Regular
+C0181,Customer 0181,Other,32,Hyderabad,Telangana,2022-05-26,Loyal
+C0182,Customer 0182,Female,45,Kolkata,West Bengal,2025-09-16,New
+C0183,Customer 0183,Female,35,Mumbai,Maharashtra,2025-08-19,Loyal
+C0184,Customer 0184,Female,37,Bhopal,Madhya Pradesh,2022-05-03,Regular
+C0185,Customer 0185,Male,25,Kolkata,West Bengal,2023-08-15,Regular
+C0186,Customer 0186,Male,50,Jaipur,Rajasthan,2024-04-04,Regular
+C0187,Customer 0187,Other,20,Hyderabad,Telangana,2022-06-14,Loyal
+C0188,Customer 0188,Male,19,Delhi,Delhi,2025-05-21,New
+C0189,Customer 0189,Female,61,Kolkata,West Bengal,2025-04-17,Loyal
+C0190,Customer 0190,Female,48,Kolkata,West Bengal,2022-03-24,Regular
+C0191,Customer 0191,Female,55,Hyderabad,Telangana,2023-07-24,Regular
+C0192,Customer 0192,Male,40,Hyderabad,Telangana,2022-07-06,Regular
+C0193,Customer 0193,Female,28,Delhi,Delhi,2025-10-04,Regular
+C0194,Customer 0194,Other,43,Hyderabad,Telangana,2023-08-14,Loyal
+C0195,Customer 0195,Male,23,Chennai,Tamil Nadu,2022-03-17,Regular
+C0196,Customer 0196,Male,50,Delhi,Delhi,2022-08-26,Loyal
+C0197,Customer 0197,Other,47,Indore,Madhya Pradesh,2025-09-08,Regular
+C0198,Customer 0198,Male,57,Mumbai,Maharashtra,2024-11-27,Loyal
+C0199,Customer 0199,Female,35,Hyderabad,Telangana,2022-04-16,Regular
+C0200,Customer 0200,Other,49,Jaipur,Rajasthan,2024-06-16,New
+C0201,Customer 0201,Other,28,Kolkata,West Bengal,2023-05-06,Regular
+C0202,Customer 0202,Male,23,Indore,Madhya Pradesh,2025-02-05,New
+C0203,Customer 0203,Female,59,Bhopal,Madhya Pradesh,2024-08-03,Loyal
+C0204,Customer 0204,Other,63,Hyderabad,Telangana,2023-08-21,Regular
+C0205,Customer 0205,Female,47,Hyderabad,Telangana,2024-08-25,Regular
+C0206,Customer 0206,Other,50,Bengaluru,Karnataka,2023-01-26,Regular
+C0207,Customer 0207,Male,44,Pune,Maharashtra,2022-05-23,Regular
+C0208,Customer 0208,Female,36,Chennai,Tamil Nadu,2023-07-02,Regular
+C0209,Customer 0209,Other,49,Kolkata,West Bengal,2025-04-02,Loyal
+C0210,Customer 0210,Male,40,Hyderabad,Telangana,2025-01-08,Regular
+C0211,Customer 0211,Male,38,Chennai,Tamil Nadu,2024-02-12,Loyal
+C0212,Customer 0212,Male,32,Mumbai,Maharashtra,2025-03-17,Loyal
+C0213,Customer 0213,Male,65,Bengaluru,Karnataka,2022-03-31,Regular
+C0214,Customer 0214,Other,59,Bengaluru,Karnataka,2024-03-01,Loyal
+C0215,Customer 0215,Female,50,Hyderabad,Telangana,2022-03-17,Loyal
+C0216,Customer 0216,Male,24,Delhi,Delhi,2022-07-25,Regular
+C0217,Customer 0217,Other,27,Hyderabad,Telangana,2022-02-01,Regular
+C0218,Customer 0218,Male,34,Pune,Maharashtra,2022-06-03,Regular
+C0219,Customer 0219,Female,39,Bengaluru,Karnataka,2025-08-23,Loyal
+C0220,Customer 0220,Male,58,Chennai,Tamil Nadu,2024-02-18,Regular
+C0221,Customer 0221,Female,57,Hyderabad,Telangana,2025-01-13,New
+C0222,Customer 0222,Other,23,Jaipur,Rajasthan,2023-04-11,Regular
+C0223,Customer 0223,Other,24,Bhopal,Madhya Pradesh,2025-07-21,Regular
+C0224,Customer 0224,Female,38,Jaipur,Rajasthan,2022-03-01,Loyal
+C0225,Customer 0225,Male,45,Jaipur,Rajasthan,2024-01-05,New
+C0226,Customer 0226,Other,61,Chennai,Tamil Nadu,2024-04-23,Loyal
+C0227,Customer 0227,Female,57,Pune,Maharashtra,2022-12-25,Loyal
+C0228,Customer 0228,Female,49,Kolkata,West Bengal,2025-10-31,Loyal
+C0229,Customer 0229,Male,58,Pune,Maharashtra,2023-04-21,Regular
+C0230,Customer 0230,Female,47,Jaipur,Rajasthan,2025-09-27,Loyal
+C0231,Customer 0231,Female,46,Chennai,Tamil Nadu,2022-11-20,Loyal
+C0232,Customer 0232,Other,45,Kolkata,West Bengal,2023-09-05,Regular
+C0233,Customer 0233,Female,42,Hyderabad,Telangana,2023-09-11,Loyal
+C0234,Customer 0234,Male,54,Bhopal,Madhya Pradesh,2023-05-01,Regular
+C0235,Customer 0235,Female,60,Jaipur,Rajasthan,2023-08-28,Regular
+C0236,Customer 0236,Other,65,Indore,Madhya Pradesh,2025-03-05,Loyal
+C0237,Customer 0237,Male,32,Kolkata,West Bengal,2024-10-14,Regular
+C0238,Customer 0238,Other,30,Delhi,Delhi,2023-03-25,Regular
+C0239,Customer 0239,Female,58,Pune,Maharashtra,2025-07-10,Regular
+C0240,Customer 0240,Female,55,Jaipur,Rajasthan,2024-06-21,Regular
+C0241,Customer 0241,Male,38,Pune,Maharashtra,2022-07-04,Regular
+C0242,Customer 0242,Female,52,Pune,Maharashtra,2023-02-16,Loyal
+C0243,Customer 0243,Other,35,Delhi,Delhi,2024-12-23,Loyal
+C0244,Customer 0244,Male,65,Jaipur,Rajasthan,2024-09-13,Loyal
+C0245,Customer 0245,Female,27,Bhopal,Madhya Pradesh,2024-08-17,Loyal
+C0246,Customer 0246,Other,61,Mumbai,Maharashtra,2025-10-17,Loyal
+C0247,Customer 0247,Female,43,Chennai,Tamil Nadu,2024-01-20,New
+C0248,Customer 0248,Male,41,Chennai,Tamil Nadu,2022-09-11,Regular
+C0249,Customer 0249,Male,58,Jaipur,Rajasthan,2025-04-12,Loyal
+C0250,Customer 0250,Female,48,Bhopal,Madhya Pradesh,2025-10-14,New
+C0251,Customer 0251,Other,32,Chennai,Tamil Nadu,2023-11-03,Regular
+C0252,Customer 0252,Other,44,Hyderabad,Telangana,2023-09-11,New
+C0253,Customer 0253,Male,49,Indore,Madhya Pradesh,2022-03-18,New
+C0254,Customer 0254,Female,42,Mumbai,Maharashtra,2025-01-05,Regular
+C0255,Customer 0255,Other,65,Chennai,Tamil Nadu,2024-05-08,Regular
+C0256,Customer 0256,Female,49,Bengaluru,Karnataka,2025-09-03,Regular
+C0257,Customer 0257,Other,41,Jaipur,Rajasthan,2022-03-09,New
+C0258,Customer 0258,Male,24,Hyderabad,Telangana,2023-04-29,Loyal
+C0259,Customer 0259,Other,40,Delhi,Delhi,2025-01-20,New
+C0260,Customer 0260,Female,47,Jaipur,Rajasthan,2023-01-24,New
+C0261,Customer 0261,Other,56,Mumbai,Maharashtra,2025-08-07,Loyal
+C0262,Customer 0262,Female,26,Indore,Madhya Pradesh,2023-11-15,Loyal
+C0263,Customer 0263,Other,31,Mumbai,Maharashtra,2022-05-21,Regular
+C0264,Customer 0264,Female,56,Mumbai,Maharashtra,2023-11-04,New
+C0265,Customer 0265,Other,34,Pune,Maharashtra,2022-09-24,Loyal
+C0266,Customer 0266,Female,26,Bhopal,Madhya Pradesh,2025-09-15,New
+C0267,Customer 0267,Male,19,Mumbai,Maharashtra,2025-04-20,New
+C0268,Customer 0268,Other,44,Indore,Madhya Pradesh,2022-09-17,Regular
+C0269,Customer 0269,Male,41,Bhopal,Madhya Pradesh,2024-09-02,Regular
+C0270,Customer 0270,Other,32,Bhopal,Madhya Pradesh,2024-07-14,Loyal
+C0271,Customer 0271,Other,37,Indore,Madhya Pradesh,2025-09-11,Regular
+C0272,Customer 0272,Male,43,Indore,Madhya Pradesh,2022-05-05,Regular
+C0273,Customer 0273,Other,46,Bhopal,Madhya Pradesh,2024-10-01,New
+C0274,Customer 0274,Other,27,Bhopal,Madhya Pradesh,2023-10-22,New
+C0275,Customer 0275,Other,55,Jaipur,Rajasthan,2025-07-02,Regular
+C0276,Customer 0276,Other,51,Delhi,Delhi,2024-02-20,Regular
+C0277,Customer 0277,Male,24,Chennai,Tamil Nadu,2025-05-24,Loyal
+C0278,Customer 0278,Other,53,Bhopal,Madhya Pradesh,2025-09-02,Regular
+C0279,Customer 0279,Male,32,Mumbai,Maharashtra,2024-05-30,Regular
+C0280,Customer 0280,Male,64,Hyderabad,Telangana,2024-03-27,New
+C0281,Customer 0281,Other,34,Bengaluru,Karnataka,2023-10-03,Regular
+C0282,Customer 0282,Female,23,Pune,Maharashtra,2024-08-29,Loyal
+C0283,Customer 0283,Female,65,Bhopal,Madhya Pradesh,2024-06-03,Regular
+C0284,Customer 0284,Female,55,Pune,Maharashtra,2025-02-13,Loyal
+C0285,Customer 0285,Other,25,Chennai,Tamil Nadu,2023-11-07,Regular
+C0286,Customer 0286,Male,56,Bengaluru,Karnataka,2022-04-16,Regular
+C0287,Customer 0287,Other,31,Bhopal,Madhya Pradesh,2025-03-29,New
+C0288,Customer 0288,Female,40,Hyderabad,Telangana,2023-04-05,Loyal
+C0289,Customer 0289,Male,54,Delhi,Delhi,2022-08-24,New
+C0290,Customer 0290,Other,57,Bengaluru,Karnataka,2025-02-22,Regular
+C0291,Customer 0291,Other,60,Chennai,Tamil Nadu,2022-02-23,Loyal
+C0292,Customer 0292,Female,35,Jaipur,Rajasthan,2022-03-01,Regular
+C0293,Customer 0293,Male,18,Jaipur,Rajasthan,2023-11-27,New
+C0294,Customer 0294,Other,43,Pune,Maharashtra,2025-03-05,New
+C0295,Customer 0295,Other,51,Indore,Madhya Pradesh,2022-07-07,New
+C0296,Customer 0296,Male,28,Bengaluru,Karnataka,2024-07-18,Regular
+C0297,Customer 0297,Other,23,Delhi,Delhi,2025-03-08,Loyal
+C0298,Customer 0298,Other,21,Pune,Maharashtra,2022-11-19,Regular
+C0299,Customer 0299,Other,45,Jaipur,Rajasthan,2024-06-26,Regular
+C0300,Customer 0300,Male,31,Hyderabad,Telangana,2024-04-28,Loyal
+C0301,Customer 0301,Male,25,Bhopal,Madhya Pradesh,2023-12-08,Regular
+C0302,Customer 0302,Other,60,Kolkata,West Bengal,2024-09-23,Regular
+C0303,Customer 0303,Other,21,Mumbai,Maharashtra,2024-03-20,New
+C0304,Customer 0304,Female,34,Jaipur,Rajasthan,2023-03-09,Regular
+C0305,Customer 0305,Male,65,Bhopal,Madhya Pradesh,2022-01-16,Regular
+C0306,Customer 0306,Other,63,Pune,Maharashtra,2024-02-18,New
+C0307,Customer 0307,Male,22,Chennai,Tamil Nadu,2025-09-30,Regular
+C0308,Customer 0308,Female,47,Indore,Madhya Pradesh,2024-06-12,Loyal
+C0309,Customer 0309,Male,54,Delhi,Delhi,2025-03-25,Regular
+C0310,Customer 0310,Female,43,Bengaluru,Karnataka,2023-08-16,New
+C0311,Customer 0311,Other,47,Delhi,Delhi,2022-12-18,Loyal
+C0312,Customer 0312,Male,24,Delhi,Delhi,2022-06-30,New
+C0313,Customer 0313,Other,23,Kolkata,West Bengal,2024-03-31,Regular
+C0314,Customer 0314,Female,39,Jaipur,Rajasthan,2023-11-27,Loyal
+C0315,Customer 0315,Other,25,Bhopal,Madhya Pradesh,2024-11-11,Regular
+C0316,Customer 0316,Male,64,Mumbai,Maharashtra,2023-12-17,Loyal
+C0317,Customer 0317,Female,27,Pune,Maharashtra,2023-04-29,Regular
+C0318,Customer 0318,Female,59,Pune,Maharashtra,2025-05-18,New
+C0319,Customer 0319,Other,55,Hyderabad,Telangana,2024-08-08,Regular
+C0320,Customer 0320,Other,57,Kolkata,West Bengal,2025-08-09,Regular
+C0321,Customer 0321,Male,22,Delhi,Delhi,2022-11-06,Regular
+C0322,Customer 0322,Other,21,Jaipur,Rajasthan,2023-07-17,Regular
+C0323,Customer 0323,Male,46,Bhopal,Madhya Pradesh,2023-09-28,New
+C0324,Customer 0324,Female,59,Delhi,Delhi,2023-08-11,Loyal
+C0325,Customer 0325,Other,50,Bhopal,Madhya Pradesh,2025-06-13,Regular
+C0326,Customer 0326,Other,20,Kolkata,West Bengal,2025-02-09,Regular
+C0327,Customer 0327,Female,38,Kolkata,West Bengal,2025-08-27,Regular
+C0328,Customer 0328,Female,46,Chennai,Tamil Nadu,2022-11-05,New
+C0329,Customer 0329,Other,59,Delhi,Delhi,2022-06-22,New
+C0330,Customer 0330,Male,51,Mumbai,Maharashtra,2024-06-15,Regular
+C0331,Customer 0331,Male,36,Pune,Maharashtra,2024-01-16,Regular
+C0332,Customer 0332,Other,21,Delhi,Delhi,2025-10-22,Loyal
+C0333,Customer 0333,Male,24,Delhi,Delhi,2022-05-15,Regular
+C0334,Customer 0334,Male,64,Bengaluru,Karnataka,2023-08-05,Loyal
+C0335,Customer 0335,Male,23,Kolkata,West Bengal,2022-11-04,Regular
+C0336,Customer 0336,Male,59,Pune,Maharashtra,2023-12-18,Regular
+C0337,Customer 0337,Other,63,Bengaluru,Karnataka,2022-09-22,Loyal
+C0338,Customer 0338,Male,59,Jaipur,Rajasthan,2025-02-18,Loyal
+C0339,Customer 0339,Other,65,Pune,Maharashtra,2025-10-04,Loyal
+C0340,Customer 0340,Other,60,Chennai,Tamil Nadu,2022-07-11,Regular
+C0341,Customer 0341,Male,37,Delhi,Delhi,2022-02-07,New
+C0342,Customer 0342,Male,30,Mumbai,Maharashtra,2023-12-01,New
+C0343,Customer 0343,Female,36,Pune,Maharashtra,2022-11-14,Loyal
+C0344,Customer 0344,Other,65,Bhopal,Madhya Pradesh,2024-11-05,Loyal
+C0345,Customer 0345,Male,57,Indore,Madhya Pradesh,2025-09-17,New
+C0346,Customer 0346,Female,29,Bengaluru,Karnataka,2022-11-12,Loyal
+C0347,Customer 0347,Other,46,Kolkata,West Bengal,2022-12-06,New
+C0348,Customer 0348,Other,33,Delhi,Delhi,2025-10-17,Loyal
+C0349,Customer 0349,Other,46,Kolkata,West Bengal,2023-08-07,New
+C0350,Customer 0350,Male,30,Mumbai,Maharashtra,2023-09-26,Regular
+C0351,Customer 0351,Male,36,Kolkata,West Bengal,2024-06-21,Loyal
+C0352,Customer 0352,Male,28,Chennai,Tamil Nadu,2024-12-16,Loyal
+C0353,Customer 0353,Male,21,Kolkata,West Bengal,2022-10-11,Regular
+C0354,Customer 0354,Female,63,Delhi,Delhi,2025-02-09,Loyal
+C0355,Customer 0355,Female,28,Bhopal,Madhya Pradesh,2023-08-07,Regular
+C0356,Customer 0356,Male,23,Chennai,Tamil Nadu,2022-10-29,Loyal
+C0357,Customer 0357,Male,19,Mumbai,Maharashtra,2024-07-12,Regular
+C0358,Customer 0358,Male,33,Bengaluru,Karnataka,2024-10-25,Regular
+C0359,Customer 0359,Female,19,Bhopal,Madhya Pradesh,2024-02-07,Regular
+C0360,Customer 0360,Male,27,Bhopal,Madhya Pradesh,2025-08-24,New
+C0361,Customer 0361,Other,26,Jaipur,Rajasthan,2024-08-25,Loyal
+C0362,Customer 0362,Other,18,Hyderabad,Telangana,2024-07-07,Loyal
+C0363,Customer 0363,Female,27,Indore,Madhya Pradesh,2023-06-09,Regular
+C0364,Customer 0364,Male,25,Kolkata,West Bengal,2024-12-16,Loyal
+C0365,Customer 0365,Female,21,Mumbai,Maharashtra,2023-09-09,New
+C0366,Customer 0366,Female,25,Kolkata,West Bengal,2024-07-25,Loyal
+C0367,Customer 0367,Other,19,Hyderabad,Telangana,2025-05-07,Regular
+C0368,Customer 0368,Other,27,Kolkata,West Bengal,2023-05-11,Regular
+C0369,Customer 0369,Male,33,Indore,Madhya Pradesh,2025-06-13,Regular
+C0370,Customer 0370,Other,23,Pune,Maharashtra,2025-09-22,Regular
+C0371,Customer 0371,Other,52,Delhi,Delhi,2022-05-19,Regular
+C0372,Customer 0372,Female,42,Chennai,Tamil Nadu,2025-02-08,Loyal
+C0373,Customer 0373,Male,41,Indore,Madhya Pradesh,2025-07-25,Regular
+C0374,Customer 0374,Female,40,Indore,Madhya Pradesh,2024-01-02,New
+C0375,Customer 0375,Other,39,Bhopal,Madhya Pradesh,2025-04-06,New
+C0376,Customer 0376,Male,59,Delhi,Delhi,2025-01-23,New
+C0377,Customer 0377,Other,29,Hyderabad,Telangana,2024-09-07,Loyal
+C0378,Customer 0378,Female,36,Bhopal,Madhya Pradesh,2024-07-26,New
+C0379,Customer 0379,Male,37,Mumbai,Maharashtra,2022-03-27,Regular
+C0380,Customer 0380,Male,20,Chennai,Tamil Nadu,2024-08-27,Loyal
+C0381,Customer 0381,Male,21,Mumbai,Maharashtra,2023-08-09,Loyal
+C0382,Customer 0382,Female,41,Delhi,Delhi,2023-07-14,Regular
+C0383,Customer 0383,Male,39,Bengaluru,Karnataka,2024-06-19,Loyal
+C0384,Customer 0384,Male,51,Hyderabad,Telangana,2024-10-15,Regular
+C0385,Customer 0385,Female,45,Bhopal,Madhya Pradesh,2024-05-19,Regular
+C0386,Customer 0386,Male,38,Pune,Maharashtra,2025-01-22,New
+C0387,Customer 0387,Male,37,Delhi,Delhi,2025-09-15,Regular
+C0388,Customer 0388,Other,46,Bengaluru,Karnataka,2022-12-08,Regular
+C0389,Customer 0389,Other,45,Indore,Madhya Pradesh,2023-12-24,Regular
+C0390,Customer 0390,Other,58,Indore,Madhya Pradesh,2022-06-03,Regular
+C0391,Customer 0391,Female,19,Chennai,Tamil Nadu,2025-10-23,New
+C0392,Customer 0392,Male,20,Kolkata,West Bengal,2025-10-20,New
+C0393,Customer 0393,Male,41,Mumbai,Maharashtra,2025-08-14,Regular
+C0394,Customer 0394,Other,27,Kolkata,West Bengal,2022-03-08,Regular
+C0395,Customer 0395,Male,22,Delhi,Delhi,2024-02-01,Regular
+C0396,Customer 0396,Male,38,Chennai,Tamil Nadu,2024-01-22,Regular
+C0397,Customer 0397,Female,65,Mumbai,Maharashtra,2022-08-21,New
+C0398,Customer 0398,Other,25,Chennai,Tamil Nadu,2024-03-03,Regular
+C0399,Customer 0399,Female,57,Jaipur,Rajasthan,2024-07-02,Regular
+C0400,Customer 0400,Female,26,Hyderabad,Telangana,2023-02-14,Loyal
+C0401,Customer 0401,Other,46,Hyderabad,Telangana,2022-12-20,Loyal
+C0402,Customer 0402,Male,63,Delhi,Delhi,2025-09-29,New
+C0403,Customer 0403,Male,28,Chennai,Tamil Nadu,2023-08-18,Regular
+C0404,Customer 0404,Other,32,Pune,Maharashtra,2024-01-11,New
+C0405,Customer 0405,Female,49,Mumbai,Maharashtra,2022-10-12,New
+C0406,Customer 0406,Male,47,Chennai,Tamil Nadu,2025-03-18,Loyal
+C0407,Customer 0407,Other,23,Chennai,Tamil Nadu,2022-09-23,New
+C0408,Customer 0408,Other,44,Bengaluru,Karnataka,2024-09-07,Loyal
+C0409,Customer 0409,Female,38,Kolkata,West Bengal,2022-06-01,Regular
+C0410,Customer 0410,Other,51,Hyderabad,Telangana,2024-08-12,Regular
+C0411,Customer 0411,Other,29,Chennai,Tamil Nadu,2025-08-03,Loyal
+C0412,Customer 0412,Other,21,Pune,Maharashtra,2024-06-05,Loyal
+C0413,Customer 0413,Male,28,Chennai,Tamil Nadu,2022-11-10,New
+C0414,Customer 0414,Other,36,Mumbai,Maharashtra,2023-12-10,Loyal
+C0415,Customer 0415,Other,53,Jaipur,Rajasthan,2023-02-07,Regular
+C0416,Customer 0416,Other,23,Jaipur,Rajasthan,2025-06-12,Regular
+C0417,Customer 0417,Other,27,Pune,Maharashtra,2025-04-27,New
+C0418,Customer 0418,Male,54,Kolkata,West Bengal,2025-05-24,New
+C0419,Customer 0419,Female,59,Indore,Madhya Pradesh,2022-06-16,Loyal
+C0420,Customer 0420,Female,54,Jaipur,Rajasthan,2025-08-26,Regular
+C0421,Customer 0421,Other,52,Indore,Madhya Pradesh,2024-10-16,Regular
+C0422,Customer 0422,Female,61,Jaipur,Rajasthan,2024-09-16,Regular
+C0423,Customer 0423,Other,21,Hyderabad,Telangana,2022-05-30,New
+C0424,Customer 0424,Male,31,Bengaluru,Karnataka,2024-09-18,Regular
+C0425,Customer 0425,Other,38,Pune,Maharashtra,2023-10-03,Regular
+C0426,Customer 0426,Female,41,Delhi,Delhi,2024-03-27,Regular
+C0427,Customer 0427,Female,47,Bhopal,Madhya Pradesh,2023-10-16,New
+C0428,Customer 0428,Female,24,Hyderabad,Telangana,2023-05-23,New
+C0429,Customer 0429,Male,33,Bengaluru,Karnataka,2025-06-14,Loyal
+C0430,Customer 0430,Other,64,Pune,Maharashtra,2023-11-02,Regular
+C0431,Customer 0431,Other,47,Pune,Maharashtra,2024-10-17,Regular
+C0432,Customer 0432,Female,23,Jaipur,Rajasthan,2024-10-15,Loyal
+C0433,Customer 0433,Female,31,Chennai,Tamil Nadu,2024-07-25,Regular
+C0434,Customer 0434,Male,49,Indore,Madhya Pradesh,2022-04-14,Regular
+C0435,Customer 0435,Other,18,Hyderabad,Telangana,2023-08-09,Loyal
+C0436,Customer 0436,Male,64,Bengaluru,Karnataka,2022-10-02,Regular
+C0437,Customer 0437,Female,43,Bengaluru,Karnataka,2024-01-20,New
+C0438,Customer 0438,Male,53,Chennai,Tamil Nadu,2023-02-03,Regular
+C0439,Customer 0439,Male,53,Bengaluru,Karnataka,2024-10-29,Regular
+C0440,Customer 0440,Other,25,Kolkata,West Bengal,2025-10-25,New
+C0441,Customer 0441,Male,39,Bhopal,Madhya Pradesh,2024-03-17,Regular
+C0442,Customer 0442,Female,56,Delhi,Delhi,2022-10-23,Regular
+C0443,Customer 0443,Female,20,Chennai,Tamil Nadu,2022-03-24,New
+C0444,Customer 0444,Other,47,Delhi,Delhi,2024-08-28,New
+C0445,Customer 0445,Male,57,Chennai,Tamil Nadu,2022-10-14,Regular
+C0446,Customer 0446,Other,37,Bengaluru,Karnataka,2025-06-16,Regular
+C0447,Customer 0447,Other,49,Chennai,Tamil Nadu,2024-11-09,Regular
+C0448,Customer 0448,Female,41,Jaipur,Rajasthan,2024-08-30,Regular
+C0449,Customer 0449,Other,37,Bhopal,Madhya Pradesh,2024-05-03,Loyal
+C0450,Customer 0450,Male,34,Indore,Madhya Pradesh,2025-05-07,Loyal
+C0451,Customer 0451,Female,64,Kolkata,West Bengal,2025-03-28,New
+C0452,Customer 0452,Other,58,Hyderabad,Telangana,2022-12-16,Regular
+C0453,Customer 0453,Other,33,Bengaluru,Karnataka,2022-10-30,New
+C0454,Customer 0454,Female,46,Bhopal,Madhya Pradesh,2023-01-26,Regular
+C0455,Customer 0455,Other,31,Pune,Maharashtra,2024-04-25,Regular
+C0456,Customer 0456,Other,64,Kolkata,West Bengal,2024-08-23,New
+C0457,Customer 0457,Female,53,Pune,Maharashtra,2024-11-28,Regular
+C0458,Customer 0458,Male,38,Hyderabad,Telangana,2024-12-12,Loyal
+C0459,Customer 0459,Male,52,Hyderabad,Telangana,2024-12-27,Regular
+C0460,Customer 0460,Male,30,Jaipur,Rajasthan,2025-06-03,Loyal
+C0461,Customer 0461,Male,32,Jaipur,Rajasthan,2025-02-16,Loyal
+C0462,Customer 0462,Other,31,Jaipur,Rajasthan,2023-08-15,Regular
+C0463,Customer 0463,Male,40,Hyderabad,Telangana,2023-10-12,Regular
+C0464,Customer 0464,Female,54,Jaipur,Rajasthan,2023-08-13,Regular
+C0465,Customer 0465,Male,27,Bengaluru,Karnataka,2024-03-19,Regular
+C0466,Customer 0466,Male,46,Jaipur,Rajasthan,2022-06-11,Regular
+C0467,Customer 0467,Female,52,Hyderabad,Telangana,2023-03-15,Regular
+C0468,Customer 0468,Female,24,Chennai,Tamil Nadu,2023-07-11,Regular
+C0469,Customer 0469,Female,21,Kolkata,West Bengal,2023-05-06,Regular
+C0470,Customer 0470,Other,32,Chennai,Tamil Nadu,2023-04-08,New
+C0471,Customer 0471,Other,48,Bengaluru,Karnataka,2023-11-08,New
+C0472,Customer 0472,Other,28,Pune,Maharashtra,2022-01-11,Regular
+C0473,Customer 0473,Other,30,Hyderabad,Telangana,2024-09-04,Loyal
+C0474,Customer 0474,Male,59,Jaipur,Rajasthan,2023-10-20,New
+C0475,Customer 0475,Other,32,Bhopal,Madhya Pradesh,2025-08-28,Regular
+C0476,Customer 0476,Male,29,Indore,Madhya Pradesh,2022-12-25,Loyal
+C0477,Customer 0477,Male,29,Indore,Madhya Pradesh,2024-03-24,Loyal
+C0478,Customer 0478,Female,37,Jaipur,Rajasthan,2022-03-18,Regular
+C0479,Customer 0479,Male,47,Bhopal,Madhya Pradesh,2023-11-18,Loyal
+C0480,Customer 0480,Male,26,Chennai,Tamil Nadu,2024-12-09,Loyal
+C0481,Customer 0481,Female,25,Hyderabad,Telangana,2023-07-13,Regular
+C0482,Customer 0482,Male,63,Hyderabad,Telangana,2025-08-20,New
+C0483,Customer 0483,Other,61,Delhi,Delhi,2023-08-28,Loyal
+C0484,Customer 0484,Other,43,Pune,Maharashtra,2025-06-05,Loyal
+C0485,Customer 0485,Female,43,Chennai,Tamil Nadu,2023-11-03,Regular
+C0486,Customer 0486,Male,38,Pune,Maharashtra,2022-10-15,Loyal
+C0487,Customer 0487,Male,33,Indore,Madhya Pradesh,2023-06-19,Regular
+C0488,Customer 0488,Male,55,Jaipur,Rajasthan,2023-11-07,Regular
+C0489,Customer 0489,Other,41,Indore,Madhya Pradesh,2023-06-20,Regular
+C0490,Customer 0490,Female,47,Indore,Madhya Pradesh,2025-09-29,Regular
+C0491,Customer 0491,Other,37,Bengaluru,Karnataka,2024-10-26,Regular
+C0492,Customer 0492,Other,32,Jaipur,Rajasthan,2024-01-23,New
+C0493,Customer 0493,Female,47,Pune,Maharashtra,2024-09-06,Regular
+C0494,Customer 0494,Male,62,Kolkata,West Bengal,2024-02-05,Regular
+C0495,Customer 0495,Other,31,Hyderabad,Telangana,2025-01-05,Loyal
+C0496,Customer 0496,Other,46,Kolkata,West Bengal,2022-06-17,Regular
+C0497,Customer 0497,Other,25,Delhi,Delhi,2022-06-09,New
+C0498,Customer 0498,Female,54,Chennai,Tamil Nadu,2024-11-01,Regular
+C0499,Customer 0499,Other,46,Pune,Maharashtra,2023-11-03,New
+C0500,Customer 0500,Male,23,Mumbai,Maharashtra,2025-04-09,Loyal
